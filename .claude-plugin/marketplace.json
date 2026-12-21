@@ -9,6 +9,11 @@
       "name": "mnc-sibawayh-arabic-rules",
       "source": "./plugins/mnc-sibawayh-arabic-rules",
       "description": "مهارة سيبويه: المرجع اللغوي المعتمد من خبير اللغة العربية لوكلاء المركز الذكيين"
+    },
+    {
+      "name": "mnc-design-craft",
+      "source": "./plugins/mnc-design-craft",
+      "description": "مهارة التصميم: معايير إتقان عروض المركز ومنشوراته في Slides وDesign"
     }
   ]
 }
