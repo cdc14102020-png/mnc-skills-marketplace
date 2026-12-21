@@ -7,6 +7,7 @@
 | الحزمة | الوصف | أمر التثبيت |
 |---|---|---|
 | mnc-sibawayh-arabic-rules | مهارة سيبويه: المرجع اللغوي المعتمد من خبير اللغة العربية لضبط الإملاء والتحرير والأسلوب | `/plugin install mnc-sibawayh-arabic-rules@mnc-agent-skills` |
+| mnc-design-craft | مهارة التصميم: معايير إتقان عروض المركز ومنشوراته في Slides وDesign | `/plugin install mnc-design-craft@mnc-agent-skills` |
 
 ## التثبيت (مرة واحدة لكل عضو)
 
@@ -15,6 +16,7 @@
 ```
 /plugin marketplace add cdc14102020-png/mnc-skills-marketplace
 /plugin install mnc-sibawayh-arabic-rules@mnc-agent-skills
+/plugin install mnc-design-craft@mnc-agent-skills
 ```
 
 يجب أن يبقى المستودع عامًا (Public) ليعمل الأمر الأول بهذه الصيغة المختصرة.
